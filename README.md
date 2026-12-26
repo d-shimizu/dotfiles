@@ -34,6 +34,9 @@ ln -s $DOTFILES/claude/rules ~/.claude/rules
 ln -s $DOTFILES/claude/hooks ~/.claude/hooks
 # 自分用プラグイン（~/.claude/skills/<name>/ に置くと <name>@skills-dir として読み込まれる）
 ln -s $DOTFILES/claude/plugins/aws-setup ~/.claude/skills/aws-setup
+
+# zsh: Claude Code を環境別の設定で起動する claude-env（~/.zshrc から source する）
+# [[ -f $DOTFILES/zsh/claude.zsh ]] && source $DOTFILES/zsh/claude.zsh
 ```
 
 `*.example` のファイルはユーザー名やホスト名などがダミー値になっているため、コピーしてから環境に合わせて編集する（`git/config.example` は各リポジトリの `.git/config` のサンプル）。
