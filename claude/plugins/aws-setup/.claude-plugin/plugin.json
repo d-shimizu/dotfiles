@@ -1,0 +1,8 @@
+{
+  "name": "aws-setup",
+  "version": "0.1.0",
+  "description": "AWS を Claude Code から操作するための共通設定: AWS_PROFILE を強制するフック、CloudWatch MCP、セットアップ確認 skill",
+  "author": {
+    "name": "d-shimizu"
+  }
+}

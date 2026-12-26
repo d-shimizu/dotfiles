@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cloudwatch": {
+      "command": "uvx",
+      "args": ["--python", "3.12", "awslabs.cloudwatch-mcp-server@0.3.2"],
+      "env": {
+        "AWS_REGION": "${AWS_REGION:-ap-northeast-1}",
+        "FASTMCP_LOG_LEVEL": "ERROR"
+      }
+    }
+  }
+}

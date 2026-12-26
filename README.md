@@ -14,7 +14,7 @@
 | `tmux/` | tmux 設定・起動用スクリプト | `~/.tmux.conf` |
 | `git/` | git 設定のサンプル・GitHub への SSH 接続手順（[git/README.md](git/README.md)） | `~/.gitconfig` |
 | `.ssh/` | SSH 設定のサンプル | `~/.ssh/config` |
-| `claude/` | Claude Code のユーザー共通指示（`CLAUDE.md`）・ルール（`rules/`）・フック用スクリプト（`hooks/`） | `~/.claude/CLAUDE.md`, `~/.claude/rules`, `~/.claude/hooks` |
+| `claude/` | Claude Code のユーザー共通指示（`CLAUDE.md`）・ルール（`rules/`）・フック用スクリプト（`hooks/`）・自分用プラグイン（`plugins/`。AWS 操作用の `aws-setup` など） | `~/.claude/CLAUDE.md`, `~/.claude/rules`, `~/.claude/hooks`, `~/.claude/skills/<plugin>` |
 
 ## セットアップ
 
@@ -32,6 +32,8 @@ ln -s $DOTFILES/tmux/.tmux.conf ~/.tmux.conf
 ln -s $DOTFILES/claude/CLAUDE.md ~/.claude/CLAUDE.md
 ln -s $DOTFILES/claude/rules ~/.claude/rules
 ln -s $DOTFILES/claude/hooks ~/.claude/hooks
+# 自分用プラグイン（~/.claude/skills/<name>/ に置くと <name>@skills-dir として読み込まれる）
+ln -s $DOTFILES/claude/plugins/aws-setup ~/.claude/skills/aws-setup
 ```
 
 `*.example` のファイルはユーザー名やホスト名などがダミー値になっているため、コピーしてから環境に合わせて編集する（`git/config.example` は各リポジトリの `.git/config` のサンプル）。
